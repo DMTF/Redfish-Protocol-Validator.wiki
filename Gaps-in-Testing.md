@@ -1,4 +1,4 @@
-The tool is currently aligned with version 1.20.0 of the Redfish Specification.
+The tool is currently aligned with version 1.22.0 of the Redfish Specification.
 The following sections are not covered by testing with this tool.
 
 * 6 Protocol details
@@ -92,17 +92,19 @@ Message Registry.
 * 13.4 Authorization
     * Mostly untested.
     * Some role tests exist.
-* 13.5.3 Atomic password changes
+* 13.5.5 Time-based One-Time Password secret key handling
+    * Entire section not tested.
+* 13.6.3 Atomic password changes
     * If the RequireChangePasswordAction property in the AccountService resource contains true , services shall reject modifications to the Password property in ManagerAccount resources in PATCH or PUT operations.
     * If a user is changing their own password, the SessionAccountPassword parameter shall contain the current password of the account.
     * If an administrator is performing the password change for a different user, the SessionAccountPassword parameter shall contain the administrator's password.
-* 13.5.4 Password change required handling
+* 13.6.4 Password change required handling
     * Resources that have the property set to true shall require the user to change the write-only Password property in that resource before access is granted.
     • A POST operation on the ChangePassword action on the ManagerAccount resource associated with the account to update the Password property. If the value of Password is changed, the service shall also set the PasswordChangeRequired property to false.
     * A DELETE operation on Session resources representing open sessions associated with the account.
-* 13.6 Asynchronous tasks
+* 13.7 Asynchronous tasks
     * Entire section not tested.
-* 13.7 Event subscriptions
+* 13.8 Event subscriptions
     * Entire section not tested.
 * 14 Redfish host interface
     * Entire section not tested.
