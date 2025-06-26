@@ -1,4 +1,4 @@
-The tool is currently aligned with version 1.22.0 of the Redfish Specification.
+The tool is currently aligned with version 1.22.1 of the Redfish Specification.
 The following sections are not covered by testing with this tool.
 
 * 6 Protocol details
